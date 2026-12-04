@@ -16,21 +16,11 @@
       background: #fff8e5;
     }
 
-    /* title area */
-    header {
-      height: 73px;
-      display: flex;
-      align-items: center;
-      justify-content: flex-end;
-      padding-right: 28px;
-      background: #e3d1d1;
-      border-bottom: 3px solid #d88b9c;
-    }
-
     #current-day {
       margin: 0;
       font: bold 22px Arial, sans-serif;
       color: #34251e;
+      justify-self: end;
     }
 
     main {
@@ -330,7 +320,7 @@
       height: 100px;
       padding: 0 6%;
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1fr auto 1fr;
       align-items: center;
       background: #fff8e5;
       border-bottom: 6px solid #d88b9c;
@@ -376,11 +366,8 @@
         <h1>DINNER RUSH</h1>
       </div>
     </div>
-  <!--
-  <header>
     <p id="current-day">Day 1</p>
-  -->
-  </header>
+    </header>
   <main>
     <!-- puts customer box and earnings box in left column -->
     <section class="left-column">
@@ -456,7 +443,7 @@
   </dialog>
 
   <dialog id="week">
-    <h2>Two days done</h2>
+    <h2>Seven days done</h2>
     <p id="week-summary"></p>
     <button id="week-menu" type="button">Back to menu</button>
   </dialog>
